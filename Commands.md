@@ -62,21 +62,6 @@
 **heal** : _Nebula.heal_ : _health_
 \
 \
-**command** : _permission_ : _aliases_
-\
-\
-**command** : _permission_ : _aliases_
-\
-\
-**command** : _permission_ : _aliases_
-\
-\
-**command** : _permission_ : _aliases_
-\
-\
-**command** : _permission_ : _aliases_
-\
-\
 **list** : _Nebula.list_
 \
 \
