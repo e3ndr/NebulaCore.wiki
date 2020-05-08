@@ -29,69 +29,6 @@
 **kill** : _Nebula.kill_
 \
 \
-**heal** : _Nebula.heal_ : _health_
-\
-\
-**list** : _Nebula.list_
-\
-\
-**hat** : _Nebula.hat_
-\
-\
-**smite** : _Nebula.smite_
-\
-\
-**nick** : _Nebula.nick_ : _nickname (resetnick)_
-\
-\
-**realname** : _Nebula.realname_
-\
-\
-**warp** : _Nebula.warp.(warp/del/add/list)_ : _warps, delwarp, addwarp_
-\
-\
-**suicide** : _Nebula.kill.self_
-\
-\
-**invsee** : _Nebula.invsee_
-\
-\
-**kill** : _Nebula.kill_
-\
-\
-**heal** : _Nebula.heal_ : _health_
-\
-\
-**list** : _Nebula.list_
-\
-\
-**hat** : _Nebula.hat_
-\
-\
-**smite** : _Nebula.smite_
-\
-\
-**nick** : _Nebula.nick_ : _nickname (resetnick)_
-\
-\
-**realname** : _Nebula.realname_
-\
-\
-**warp** : _Nebula.warp.(warp/del/add/list)_ : _warps, delwarp, addwarp_
-\
-\
-**suicide** : _Nebula.kill.self_
-\
-\
-**invsee** : _Nebula.invsee_
-\
-\
-**kill** : _Nebula.kill_
-\
-\
-**heal** : _Nebula.heal_ : _health_
-\
-\
 **feed** : _Nebula.feed_ : _food_
 \
 \
